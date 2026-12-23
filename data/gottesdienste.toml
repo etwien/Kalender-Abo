@@ -2,7 +2,7 @@
 # Aufnehmen: Mittwochabend, Samstag, Sonntag, alle Jungverheirateten-Veranstaltungen,
 #            Zusatzveranstaltungen vor Ort
 # Weglassen: Prediger-Veranstaltungen, Ausfahrten zu anderen Gemeinden
-# Quelle: Aushänge „Unsere Gottesdienste im November/Dezember 2026" (Änderungen vorbehalten)
+# Quelle: Aushänge „Unsere Gottesdienste im November/Dezember 2026, Januar 2027" (Änderungen vorbehalten)
 titel = "Gemeinde"
 farbe = "#6A1B9A"
 dauer_min = 90          # Dauer steht nicht im Plan – Schätzwert
@@ -12,7 +12,7 @@ erinnerung_min = 60
 # Gelten automatisch für die nächsten 12 Monate (täglich fortgeschrieben).
 # Sobald ein Monatsplan abfotografiert ist, Monat hier eintragen –
 # dann gilt für diesen Monat ausschließlich der Plan unten.
-geplante_monate = ["2026-11", "2026-12"]
+geplante_monate = ["2026-11", "2026-12", "2027-01"]
 
 [[regel]]
 wochentag = "Mi"
@@ -218,3 +218,127 @@ titel = "2. Weihnachtstag – Jugend"
 datum = 2026-12-31
 zeit = "16:00"
 titel = "Jahresabschluss – Jungverheiratete"
+
+# ---------- Januar 2027 (Plan) ----------
+
+# Gebetswoche 1.–7.1. (Dauer laut Plan)
+[[termin]]
+datum = 2027-01-01
+zeit = "19:00"
+dauer_min = 90
+titel = "Gebetstunde – Jugend"
+
+[[termin]]
+datum = 2027-01-02
+zeit = "19:00"
+dauer_min = 90
+titel = "Gebetstunde – freie Beiträge"
+
+[[termin]]
+datum = 2027-01-03
+zeit = "17:00"
+dauer_min = 90
+titel = "Gebetstunde – Jugendchor"
+
+[[termin]]
+datum = 2027-01-04
+zeit = "19:00"
+dauer_min = 90
+titel = "Gebetstunde – Akkordeon u. Gitarren"
+
+[[termin]]
+datum = 2027-01-05
+zeit = "19:00"
+dauer_min = 90
+titel = "Gebetstunde – freie Beiträge"
+
+[[termin]]
+datum = 2027-01-06
+zeit = "19:00"
+dauer_min = 60
+titel = "Gebetstunde – Gemeindechor"
+
+[[termin]]
+datum = 2027-01-07
+zeit = "19:00"
+dauer_min = 60
+titel = "Gebetstunde – freie Beiträge"
+
+# Mittwoch
+[[serie]]
+titel = "Bibelstunde"
+zeit = "19:00"
+dauer_min = 60
+daten = [2027-01-13, 2027-01-20, 2027-01-27]
+
+# Samstag
+[[termin]]
+datum = 2027-01-02
+zeit = "14:00"
+titel = "Kinderstundenlehrer – Jahresplanung"
+
+[[termin]]
+datum = 2027-01-09
+zeit = "17:00"
+titel = "Chorgemeinschaft"
+
+[[termin]]
+datum = 2027-01-16
+zeit = "19:00"
+titel = "Gebetstunde"
+
+[[termin]]
+datum = 2027-01-23
+zeit = "19:00"
+titel = "Berichte – Mongolei + Kasachstan"
+
+[[termin]]
+datum = 2027-01-30
+zeit = "19:00"
+titel = "Gemeindestunde"
+
+# Sonntag
+[[termin]]
+datum = 2027-01-03
+zeit = "10:00"
+titel = "Gottesdienst – Chor"
+
+[[termin]]
+datum = 2027-01-10
+zeit = "10:00"
+titel = "Gottesdienst – Chor"
+
+[[termin]]
+datum = 2027-01-17
+zeit = "10:00"
+titel = "Gottesdienst – Chor"
+
+[[termin]]
+datum = 2027-01-24
+zeit = "10:00"
+titel = "Gottesdienst – Chor"
+
+[[termin]]
+datum = 2027-01-31
+zeit = "10:00"
+titel = "Gottesdienst – Chor"
+
+[[termin]]
+datum = 2027-01-10
+zeit = "17:00"
+titel = "Gottesdienst – Akkordeon u. Gitarren"
+
+[[termin]]
+datum = 2027-01-17
+zeit = "17:00"
+titel = "Gottesdienst – Jungschar"
+
+[[termin]]
+datum = 2027-01-24
+zeit = "17:00"
+titel = "Gottesdienst – Ki.Gr. 7"
+
+[[termin]]
+datum = 2027-01-31
+zeit = "17:00"
+titel = "Gottesdienst – Jugend"
